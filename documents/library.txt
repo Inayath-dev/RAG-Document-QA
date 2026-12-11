@@ -1,0 +1,5 @@
+The library opening hours are 9 AM to 5 PM from Monday to Friday. The library is closed on Sunday.
+
+A student can borrow up to three books for 14 days. A library late return fine is 2 rupees per book per day.
+
+Students need a college identity card to borrow books. Reference books can only be read inside the library.

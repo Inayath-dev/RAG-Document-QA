@@ -1,0 +1,5 @@
+The computer lab has 40 computers. The computer lab opens at 8 AM on weekdays.
+
+Food and drinks are not allowed inside the computer lab. Students must report damaged equipment to the lab instructor.
+
+The computer lab provides Python and Visual Studio Code for programming practice. Students must save their files before logging out.

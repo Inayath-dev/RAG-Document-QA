@@ -1,0 +1,5 @@
+The sample AI internship lasts four weeks. The internship includes prompt engineering, structured output and document question answering.
+
+Each internship project requires a public GitHub repository. The README should explain the installation steps and how to run the project.
+
+The sample internship final project submission deadline is 20 December 2026. The final project review takes place after submission.
